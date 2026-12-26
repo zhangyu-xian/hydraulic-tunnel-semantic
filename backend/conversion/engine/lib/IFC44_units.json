@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "description": "Native LENGTH/AREA/VOLUME/ANGLE are read as mm/m2/m3/deg. NUMBER fields use the explicit units below; no automatic SI assumption. Additional dimensions must be configured before export preparation.",
+  "by_data_type": {
+    "IfcForceMeasure": "kN",
+    "IfcPressureMeasure": "MPa",
+    "IfcModulusOfElasticityMeasure": "MPa",
+    "IfcMassPerLengthMeasure": "kg/m"
+  },
+  "by_property": {}
+}

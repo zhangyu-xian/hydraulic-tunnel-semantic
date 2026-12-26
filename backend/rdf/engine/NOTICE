@@ -1,0 +1,5 @@
+IFCtoRDF 0.4, https://github.com/pipauwel/IFCtoRDF
+Copyright 2016 Pieter Pauwels, Ghent University, Jyrki Oraskari, Aalto University, Lewis John McGibbney, Apache.
+This distribution includes the project's modified IFC4X4 reader, writer and mapping catalog.
+The IFC4X4 EXPRESS schema is copyright buildingSMART International Limited, 1996–2024.
+The bundled ifcOWL files retain their own embedded attributions.
