@@ -1,0 +1,43 @@
+# Local tests of Hy_tunnel's delivery profile. Input: Index.rdf UNION the
+# RDF/XML link datasets. Independent payload documents remain separate.
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ct: <https://standards.iso.org/iso/21597/-1/ed-1/en/Container#> .
+@prefix ls: <https://standards.iso.org/iso/21597/-1/ed-1/en/Linkset#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix h: <urn:hy-tunnel:checks:> .
+
+h:Header a sh:NodeShape ;
+    sh:targetClass ct:ContainerDescription ;
+    sh:class owl:Ontology ;
+    sh:property [ sh:path ct:conformanceIndicator ; sh:hasValue "ICDD-Part1-Container" ; sh:maxCount 1 ] ;
+    sh:property [ sh:path owl:imports ; sh:hasValue <https://standards.iso.org/iso/21597/-1/ed-1/en/Container> ] ;
+    sh:property [ sh:path ct:publishedBy ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:or ( [ sh:class ct:Person ] [ sh:class ct:Organisation ] ) ] ;
+    sh:property [ sh:path ct:containsDocument ; sh:class ct:InternalDocument ; sh:minCount 1 ] ;
+    sh:property [ sh:path ct:containsLinkset ; sh:class ct:Linkset ] .
+
+h:Named a sh:NodeShape ;
+    sh:targetClass ct:Organisation, ct:Person, ct:InternalDocument ;
+    sh:property [ sh:path ct:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] .
+
+h:Paths a sh:NodeShape ;
+    sh:targetClass ct:InternalDocument, ct:Linkset ;
+    sh:property [ sh:path ct:filename ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ct:versionID ; sh:datatype xsd:string ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ct:priorVersion ; sh:maxCount 1 ; sh:class ct:InternalDocument ] .
+
+h:Direction a sh:NodeShape ;
+    sh:targetClass ls:DirectedBinaryLink ;
+    sh:property [ sh:path ls:hasFromLinkElement ; sh:class ls:LinkElement ; sh:minCount 1 ; sh:maxCount 1 ; sh:disjoint ls:hasToLinkElement ] ;
+    sh:property [ sh:path ls:hasToLinkElement ; sh:class ls:LinkElement ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+h:Endpoint a sh:NodeShape ;
+    sh:targetClass ls:LinkElement ;
+    sh:property [ sh:path ls:hasDocument ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ct:InternalDocument ] ;
+    sh:property [ sh:path ls:hasIdentifier ; sh:maxCount 1 ; sh:class ls:StringBasedIdentifier ] .
+
+h:Identifier a sh:NodeShape ;
+    sh:targetClass ls:StringBasedIdentifier ;
+    sh:property [ sh:path ls:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ls:identifierField ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ("GlobalId" "ELSET") ] .

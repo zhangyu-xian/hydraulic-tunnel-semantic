@@ -1,0 +1,32 @@
+#rdf{color:#176b65;border-color:#b9dad5}
+#rdf:hover{background:#effaf7}
+.fileIcon.rdf{color:#6751a1;background:#f0ecfb}
+#rdf-dialog{width:min(620px,94vw);max-height:92vh;border:none;padding:24px;font-size:13px;box-shadow:0 20px 80px #0b213d3b}
+#rdf-dialog::backdrop{background:#132b425c}
+#rdf-dialog h2{font-size:19px;letter-spacing:-.45px}
+#rdf-dialog fieldset{border:0;margin:0;padding:0;min-width:0}
+.rd-row,.rd-tabs,.rd-list label{display:flex;gap:12px;align-items:center}
+.rd-mark{display:grid;place-items:center;background:#e6f5f1;color:var(--accent);width:36px;height:36px;border-radius:10px}
+.rd-tabs{gap:24px;margin:13px 0 17px;border-bottom:1px solid var(--border)}
+.rd-tabs button{padding:9px 0;border-radius:0;border-bottom:2px solid transparent;font-weight:600;color:#65758a}
+.rd-tabs button[aria-pressed=true]{color:#00776c;border-color:currentColor}
+.rd-tabs button:hover:not(:disabled){background:none;color:#00776c}
+.rd-info{margin:19px 0 8px;font-weight:600}
+.rd-info small{font-weight:400}
+.rd-inputs select{flex:1;height:36px;font-size:13px;text-overflow:ellipsis;max-width:100%}
+.rd-box,.rd-list{border:1px solid var(--border);border-radius:10px;background:#f6f9fb;padding:15px;margin:17px 0 10px}
+.rd-box small,.rd-list small{display:block;overflow-wrap:anywhere;margin-top:3px}
+.rd-box p{margin:9px 0}
+.rd-box a,.rd-info button{font-weight:550;color:#007267}
+.rd-list{padding:2px;max-height:36vh;overflow:auto;background:white;min-height:74px}
+.rd-list label{padding:9px 13px;cursor:pointer;overflow-wrap:anywhere}
+.rd-list label:hover,.rd-list label:has(input:checked){background:#edf8f6}
+.rd-list p{padding:18px}
+.rd-list input{accent-color:var(--accent);width:15px;height:15px}
+#rdf-dialog .rd-alert{background:#fff0e9;color:#a14321;border-radius:7px;padding:9px 12px;overflow-wrap:anywhere;margin-top:10px}
+.rd-actions{margin-top:18px;border-top:1px solid var(--border);padding-top:16px;flex-wrap:wrap}
+.rd-actions span{font-size:12px;color:var(--muted)}
+@media(max-width:1220px){header .local{display:none}}
+@media(max-width:1050px){header .workspace,header .split{display:none}}
+@media(max-width:900px){header{gap:10px;padding:0 12px}header #rdf span,header #conversion span,header #linking span{display:none}header #rdf,header #linking,header #conversion{width:36px;padding:0;flex:none}}
+@media(max-width:440px){header{gap:5px;padding:0 7px}header #import{padding:0;width:36px;gap:0;font-size:0}header .brand img{display:none}#rdf-dialog{padding:15px}.rd-inputs{flex-wrap:wrap}.rd-inputs select{flex-basis:100%}}

@@ -1,0 +1,22 @@
+.dataView{display:flex;height:100%;flex-direction:column}
+.dataBar{display:flex;align-items:center;min-height:56px;gap:9px;padding:0 18px;border-bottom:1px solid var(--border)}
+.dataBar .search{max-width:58%}
+.pager{border-top:1px solid var(--border);border-bottom:0;font-size:12px;color:var(--muted);min-height:48px}
+.scroll{flex:1;min-height:0}
+table{border-spacing:0;text-align:left;font-size:12.5px;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{position:sticky;top:0;z-index:1;font-weight:550;color:#3c506a;background:#f4f7f9}
+th,td{border-right:1px solid #e7edf1;border-bottom:1px solid #e7edf1;padding:9px 15px;min-width:80px;max-width:420px;text-overflow:ellipsis;overflow:hidden}
+th button{justify-content:space-between;width:100%;gap:20px}
+th button svg{color:#8da0b3}
+th:first-child,td:first-child{background:#f4f7f9;color:var(--muted);min-width:45px;text-align:center}
+tbody tr:hover{background:#f5f9fa;cursor:pointer}
+tbody .chosen td{background:var(--soft);color:#135750}
+.sheets{padding:0 14px}
+.sheets button{display:flex;justify-content:start;padding:10px;width:100%;font-size:13px}
+.sheets small{margin-left:auto}
+.sheets .active{background:var(--soft);color:var(--accent)}
+.jsonLines{font:13px/1.7 ui-monospace,Consolas,monospace;color:#19596a;padding:10px 0}
+.jsonLines>div{display:flex}
+.jsonLines span{display:block;flex:none;padding-right:15px;text-align:right;width:80px;color:#818e9d;user-select:none}
+.jsonLines code{white-space:pre-wrap;overflow-wrap:anywhere;padding-right:18px}
+dt{overflow-wrap:anywhere}

@@ -1,0 +1,55 @@
+.rg-slot{display:contents}
+.rg-main{position:absolute;inset:0;display:flex;flex-direction:column;background:#f8fafc}
+.rg-scene{position:relative;flex:1;min-height:0;background-image:radial-gradient(#cad5de90 .85px,transparent .95px);background-size:20px 20px}
+#rg-canvas{position:absolute;inset:30px 0 54px}
+.rg-legend,.rg-controls,.rg-top,.rg-bar,.rg-modes,.rg-options,.rg-s-title,.rg-src a,.rg-loading,.rg-empty,.rg-filter form{display:flex;align-items:center}
+.rg-bar{min-height:48px;gap:5px;padding:5px 12px;background:#fff;border-bottom:1px solid var(--border)}
+.rg-bar small{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rg-modes{border-radius:8px;background:#edf2f6;padding:3px;gap:3px}
+.rg-modes button{font-size:12px;font-weight:560;color:#5f6e80;padding:4px 10px;border-radius:6px;white-space:nowrap}
+.rg-modes button[aria-pressed=true]{color:#006a60;background:#fff;box-shadow:var(--shadow)}
+.rg-top{gap:5px}
+.rg-top small{white-space:nowrap}
+.rg-legend{position:absolute;top:12px;left:16px;gap:14px;font-size:11px;color:#536880;flex-wrap:wrap;pointer-events:none}
+.rg-legend i,.rg-hit i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px}
+.rg-controls{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:5px 7px;gap:4px;border-radius:10px;background:white;border:1px solid var(--border);box-shadow:0 4px 14px #10263912}
+.rg-controls select{border:0;margin-right:4px;font-size:12px;font-weight:550;color:#42566b}
+.rg-loading,.rg-empty{position:absolute;left:50%;transform:translate(-50%,-50%);top:50%;background:#fff;border:1px solid var(--border);border-radius:10px;padding:15px 22px;box-shadow:var(--shadow);gap:10px;font-size:13px;color:#475c70;max-width:85%;overflow-wrap:anywhere}
+.rg-loading{top:110px;font-size:12px;padding:9px 13px}
+.rg-tools{padding:0 13px 20px}
+.rg-s-title{padding:14px 6px 11px;justify-content:space-between}
+.rg-tools .search{width:100%}
+.rg-filter{display:flex;gap:7px;flex-direction:column;margin-top:7px}
+.rg-filter select{width:100%;height:32px;color:#40536b}
+.rg-filter form{border:1px solid var(--border);border-radius:7px}
+.rg-filter input{border:none;height:30px;flex:1;min-width:0}
+.rg-results{margin-top:11px}
+.rg-results p{padding:10px;color:var(--muted);font-size:12px}
+.rg-hit{width:100%;text-align:left;justify-content:flex-start;padding:8px;gap:5px}
+.rg-hit.selected{background:#e7f6f2}
+.rg-hit span{min-width:0}
+.rg-hit small,.rg-hit b{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rg-hit small{font-size:11px}
+.rg-hit b{font-size:12.5px;font-weight:560}
+.rg-hit i{background:#7da8d9;flex:none}
+.rg-hit i.literal{background:#e2bd70}
+.rg-hit i.blank{background:#baa2de}
+.rg-hit i.instance{background:#63b7a8}
+.rg-details{font-size:12px}
+.rg-info{padding:15px 17px 17px;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
+.rg-type{color:#006f65;background:var(--soft);padding:3px 7px;display:inline-block;border-radius:5px;font-weight:550}
+.rg-info h3{margin:8px 0;font-size:16px;line-height:1.35;color:var(--ink)}
+.rg-term{margin-top:10px;text-align:left;line-height:1.5;user-select:text}
+.rg-term small{display:block;font-size:11px;color:#63758c}
+.rg-term span{color:#263f56;font-size:12px;white-space:pre-wrap}
+.rg-options{gap:7px;margin-top:13px;flex-wrap:wrap}
+.rg-options button{flex:1;padding:0 8px;font-size:12px;height:32px;gap:5px}
+.rg-wide{width:100%;margin-top:9px;color:#007168;border-color:#b8dad3;height:33px;font-size:12px}
+.rg-overline{text-transform:uppercase;letter-spacing:.7px;font-size:10.5px;color:#65758a;font-weight:650;margin-bottom:9px}
+.rg-connection{margin:7px 0;padding-bottom:5px;border-bottom:1px solid #f0f3f7}
+.rg-connection button{display:block;text-align:left;max-width:100%;padding:2px 3px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:12px}
+.rg-connection button:first-child{font-size:11px;color:#44658d}
+.rg-src{margin-top:12px}
+.rg-src a{font-size:12px;gap:6px;color:#007569;justify-content:flex-start;font-weight:550}
+.rg-src small{display:block;margin-top:3px}
+@media(max-width:650px){.rg-bar{gap:2px;padding:5px 3px}.rg-bar small{font-size:10px}.rg-modes button{font-size:11px;padding:4px 5px}.rg-bar .icon{width:25px}.rg-top small{display:none}.rg-legend{gap:9px}}
